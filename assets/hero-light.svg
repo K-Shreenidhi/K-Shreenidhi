@@ -29,7 +29,7 @@
 <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path class="g" d="M40 0H0V40"/></pattern><clipPath id="k"><rect width="840" height="352" rx="6"/></clipPath></defs>
 <rect x=".5" y=".5" width="839" height="351" rx="6" fill="#FFFFFF" stroke="#D3DCD9"/>
 <rect width="840" height="352" fill="url(#g)" clip-path="url(#k)"/>
-<text x="38" y="102" class="s b" style="font-size:66px">K Shreenidhi</text><text x="40" y="146" class="s" style="font-size:20px">I build AI systems that have to prove their</text><text x="40" y="173" class="s" style="font-size:20px">output works before anyone trusts it.</text><text x="800" y="68" class="m e d">CSE, NIE Mysore, 2024–2028</text><text x="800" y="90" class="m e d">9.23 CGPA</text><text x="800" y="112" class="m e a">Seeking internships, Bangalore</text>
+<text x="38" y="102" class="s b" style="font-size:66px">K Shreenidhi</text><text x="40" y="146" class="s" style="font-size:20px">I build AI systems that have to prove their</text><text x="40" y="173" class="s" style="font-size:20px">output works before anyone trusts it.</text><text x="800" y="68" class="m e d">CSE, NIE Mysore, 2024–2028</text><text x="800" y="90" class="m e d">9.23 CGPA</text>
 <path class="r" d="M0 208.5H840"/>
 <path class="w" d="M176 264L247 264"/><path class="tip" d="M247 264l-7 -4v8z"/><path class="w" d="M384 264L455 264"/><path class="tip" d="M455 264l-7 -4v8z"/><path class="w" d="M592 264L663 264"/><path class="tip" d="M663 264l-7 -4v8z"/><path class="w" stroke-dasharray="4 4" d="M524 288V318H316V295"/><path class="tip" d="M316 289l-4 7h8z"/><text x="420" y="338" class="m c d">tests fail</text><text x="628" y="254" class="m c d">pass</text>
 <circle class="a dot" r="6"/>

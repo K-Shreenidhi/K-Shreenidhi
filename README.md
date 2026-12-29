@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="K Shreenidhi. I build AI systems that have to prove their output works before anyone trusts it. 3rd-year CSE student at NIE Mysore, 2024 to 2028, 9.23 CGPA, seeking internships in Bangalore. Diagram: a ticket goes to an agent, then a sandbox; failed tests go back to the agent, passing ones go to human approval.">
+  <img src="assets/hero-light.svg" width="100%" alt="K Shreenidhi. I build AI systems that have to prove their output works before anyone trusts it. 3rd-year CSE student at NIE Mysore, 2024 to 2028, 9.23 CGPA. Diagram: a ticket goes to an agent, then a sandbox; failed tests go back to the agent, passing ones go to human approval.">
 </picture>
 
 <a href="https://github.com/K-Shreenidhi/autoremediate">
@@ -40,5 +40,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <img src="assets/stack-light.svg" width="100%" alt="Tech stack. Core: Python, Docker. Models: PyTorch, scikit-learn. Agents: LangGraph, MCP. Services: FastAPI, Redis, PostgreSQL. Interface: React, JavaScript.">
 </picture>
-
-**Hiring interns in Bangalore?** Email me at [shreenidhi.kuntnal06@gmail.com](mailto:shreenidhi.kuntnal06@gmail.com).
