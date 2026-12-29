@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" width="400" height="456" role="img" aria-label="K Shreenidhi. I build AI systems that have to prove their output works before anyone trusts it.">
+<title>K Shreenidhi. I build AI systems that have to prove their output works before anyone trusts it.</title>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#12191A}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#12191A;font-size:13px}
+.d{fill:#53605E}
+.a{fill:#007A55}
+.on{fill:#FFFFFF}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+.b{font-weight:700}
+.box{fill:#F6F9F8;stroke:#8A9895;stroke-width:1.25}
+.w{fill:none;stroke:#8A9895;stroke-width:1.25}
+.aw{fill:none;stroke:#007A55;stroke-width:2}
+.r{stroke:#D3DCD9;stroke-width:1}
+.g{fill:none;stroke:#EEF3F1;stroke-width:1}
+.tip{fill:#8A9895}
+.dot{transform:translate(94px,406px);animation:go 11s linear infinite}
+@keyframes go{0%{transform:translate(94px,306px)}8%{transform:translate(94px,306px)}18%{transform:translate(286px,306px)}26%{transform:translate(286px,306px)}36%{transform:translate(286px,406px)}42%{transform:translate(286px,406px)}43%{transform:translate(330px,406px)}53%{transform:translate(330px,306px)}56%{transform:translate(286px,306px)}62%{transform:translate(286px,306px)}72%{transform:translate(286px,406px)}78%{transform:translate(286px,406px)}88%{transform:translate(94px,406px)}100%{transform:translate(94px,406px)}}
+.l{opacity:0;animation:11s linear infinite}
+.l4{opacity:1}
+.l1{animation-name:k1}.l2{animation-name:k2}.l3{animation-name:k3}.l4{animation-name:k4}
+@keyframes k1{0%{opacity:0}1%{opacity:1}8%{opacity:1}9%{opacity:0}100%{opacity:0}}
+@keyframes k2{0%{opacity:0}17%{opacity:0}18%{opacity:1}26%{opacity:1}27%{opacity:0}55%{opacity:0}56%{opacity:1}62%{opacity:1}63%{opacity:0}100%{opacity:0}}
+@keyframes k3{0%{opacity:0}35%{opacity:0}36%{opacity:1}42%{opacity:1}43%{opacity:0}71%{opacity:0}72%{opacity:1}78%{opacity:1}79%{opacity:0}100%{opacity:0}}
+@keyframes k4{0%{opacity:0}87%{opacity:0}88%{opacity:1}98%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path class="g" d="M40 0H0V40"/></pattern><clipPath id="k"><rect width="400" height="456" rx="6"/></clipPath></defs>
+<rect x=".5" y=".5" width="399" height="455" rx="6" fill="#FFFFFF" stroke="#D3DCD9"/>
+<rect width="400" height="456" fill="url(#g)" clip-path="url(#k)"/>
+<text x="23" y="68" class="s b" style="font-size:50px">K Shreenidhi</text><text x="24" y="104" class="s" style="font-size:19px">I build AI systems that have to</text><text x="24" y="130" class="s" style="font-size:19px">prove their output works before</text><text x="24" y="156" class="s" style="font-size:19px">anyone trusts it.</text><text x="24" y="192" class="m d" style="font-size:14px">CSE, NIE Mysore, 2024–2028</text><text x="24" y="213" class="m d" style="font-size:14px">9.23 CGPA</text><text x="24" y="234" class="m a" style="font-size:14px">Seeking internships, Bangalore</text>
+<path class="r" d="M0 256.5H400"/>
+<path class="w" d="M164 306L235 306"/><path class="tip" d="M235 306l-7 -4v8z"/><path class="w" d="M286 330L286 381"/><path class="tip" d="M286 381l-4 -7h8z"/><path class="w" d="M236 406L165 406"/><path class="tip" d="M165 406l7 -4v8z"/><path class="w" stroke-dasharray="4 4" d="M330 382V337"/><path class="tip" d="M330 331l-4 7h8z"/><text x="340" y="361" class="m d" style="font-size:14px">fail</text><text x="200" y="396" class="m c d" style="font-size:14px">pass</text>
+<circle class="a dot" r="6"/>
+<rect class="box" x="24" y="282" width="140" height="48" rx="4"/><text x="94.0" y="310.5" class="m c" style="font-size:16px">ticket</text><rect class="aw l l1" x="24" y="282" width="140" height="48" rx="4"/><rect class="box" x="236" y="282" width="140" height="48" rx="4"/><text x="306.0" y="310.5" class="m c" style="font-size:16px">agent</text><rect class="aw l l2" x="236" y="282" width="140" height="48" rx="4"/><rect class="box" x="236" y="382" width="140" height="48" rx="4"/><text x="306.0" y="410.5" class="m c" style="font-size:16px">sandbox</text><rect class="aw l l3" x="236" y="382" width="140" height="48" rx="4"/><rect class="box" x="24" y="382" width="140" height="48" rx="4"/><text x="94.0" y="410.5" class="m c" style="font-size:16px">approval</text><g class="l l4"><rect class="a" x="24" y="382" width="140" height="48" rx="4"/><text x="94.0" y="410.5" class="m c b on" style="font-size:16px">approval</text></g>
+
+</svg>

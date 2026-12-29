@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210" role="img" aria-label="Tech stack. Core: Python, Docker. Models: PyTorch, scikit-learn. Agents: LangGraph, MCP. Services: FastAPI, Redis, PostgreSQL. Interface: React, JavaScript.">
+<title>Tech stack. Core: Python, Docker. Models: PyTorch, scikit-learn. Agents: LangGraph, MCP. Services: FastAPI, Redis, PostgreSQL. Interface: React, JavaScript.</title>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#EEF3F1}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#EEF3F1;font-size:13px}
+.d{fill:#A3AFAC}
+.a{fill:#3DF5B0}
+.on{fill:#07130E}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+.b{font-weight:700}
+.box{fill:#161B1E;stroke:#5C6A68;stroke-width:1.25}
+.w{fill:none;stroke:#5C6A68;stroke-width:1.25}
+.aw{fill:none;stroke:#3DF5B0;stroke-width:2}
+.r{stroke:#2C3438;stroke-width:1}
+.g{fill:none;stroke:#1A2023;stroke-width:1}
+.tip{fill:#5C6A68}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<rect x=".5" y=".5" width="399" height="209" rx="6" fill="#101416" stroke="#2C3438"/>
+
+<text x="24" y="26" class="m a" style="font-size:14px">Core</text><text x="122" y="26" class="m" style="font-size:14px">Python, Docker</text><path class="r" d="M0 42.5H400"/><text x="24" y="68" class="m a" style="font-size:14px">Models</text><text x="122" y="68" class="m" style="font-size:14px">PyTorch, scikit-learn</text><path class="r" d="M0 84.5H400"/><text x="24" y="110" class="m a" style="font-size:14px">Agents</text><text x="122" y="110" class="m" style="font-size:14px">LangGraph, MCP</text><path class="r" d="M0 126.5H400"/><text x="24" y="152" class="m a" style="font-size:14px">Services</text><text x="122" y="152" class="m" style="font-size:14px">FastAPI, Redis, PostgreSQL</text><path class="r" d="M0 168.5H400"/><text x="24" y="194" class="m a" style="font-size:14px">Interface</text><text x="122" y="194" class="m" style="font-size:14px">React, JavaScript</text>
+</svg>

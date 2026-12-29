@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" width="400" height="456" role="img" aria-label="vit-cifar10: Vision Transformer written from scratch, attention and LayerNorm included. 83.54% CIFAR-10 test accuracy with no pretrained weights. Stack: Python, PyTorch.">
+<title>vit-cifar10: Vision Transformer written from scratch, attention and LayerNorm included. 83.54% CIFAR-10 test accuracy with no pretrained weights. Stack: Python, PyTorch.</title>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#EEF3F1}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#EEF3F1;font-size:13px}
+.d{fill:#A3AFAC}
+.a{fill:#3DF5B0}
+.on{fill:#07130E}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+.b{font-weight:700}
+.box{fill:#161B1E;stroke:#5C6A68;stroke-width:1.25}
+.w{fill:none;stroke:#5C6A68;stroke-width:1.25}
+.aw{fill:none;stroke:#3DF5B0;stroke-width:2}
+.r{stroke:#2C3438;stroke-width:1}
+.g{fill:none;stroke:#1A2023;stroke-width:1}
+.tip{fill:#5C6A68}
+.slide{transform:translate(13px,0);animation:sl 6s steps(1) infinite}@keyframes sl{0%{transform:translate(-26px,0)}20%{transform:translate(-13px,0)}40%{transform:translate(0,0)}60%{transform:translate(13px,0)}80%{transform:translate(26px,0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<rect x=".5" y=".5" width="399" height="455" rx="6" fill="#101416" stroke="#2C3438"/>
+
+<text x="24" y="52" class="s b" style="font-size:30px">vit-cifar10</text><text x="24" y="84" class="s" style="font-size:17px">Vision Transformer written from</text><text x="24" y="108" class="s" style="font-size:17px">scratch, attention and LayerNorm</text><text x="24" y="132" class="s" style="font-size:17px">included.</text><text x="23" y="182" class="m b a" style="font-size:30px">83.54%</text><text x="146" y="169" class="s d" style="font-size:15px">CIFAR-10 test accuracy with</text><text x="146" y="188" class="s d" style="font-size:15px">no pretrained weights</text>
+<path class="r" d="M0 208.5H400M0 384.5H400"/>
+<g transform="translate(24 228)"><path class="w" style="stroke-width:.8" d="M12 4V108M12 4H116M25 4V108M12 17H116M38 4V108M12 30H116M51 4V108M12 43H116M64 4V108M12 56H116M77 4V108M12 69H116M90 4V108M12 82H116M103 4V108M12 95H116M116 4V108M12 108H116"/><rect class="aw" x="44.5" y="36.5" width="26" height="26" style="stroke-dasharray:3 3;stroke-width:1.5"/><rect class="aw slide" x="44.5" y="36.5" width="26" height="26"/><text x="64" y="133" class="m c d">8×8, stride 4</text><path class="w" d="M122 56L146 56"/><path class="tip" d="M146 56l-7 -4v8z"/><rect class="box" x="150" y="14" width="12" height="84" rx="2"/><rect class="box" x="167" y="14" width="12" height="84" rx="2"/><rect class="box" x="184" y="14" width="12" height="84" rx="2"/><rect class="box" x="201" y="14" width="12" height="84" rx="2"/><rect class="box" x="218" y="14" width="12" height="84" rx="2"/><rect class="box" x="235" y="14" width="12" height="84" rx="2"/><text x="198" y="133" class="m c d">6 blocks</text><path class="w" d="M252 56L276 56"/><path class="tip" d="M276 56l-7 -4v8z"/><rect class="box" x="284" y="4.0" width="14" height="7" rx="1"/><rect class="box" x="284" y="14.6" width="23" height="7" rx="1"/><rect class="box" x="284" y="25.2" width="20" height="7" rx="1"/><rect class="a" x="284" y="35.8" width="56" height="7" rx="1"/><rect class="box" x="284" y="46.4" width="14" height="7" rx="1"/><rect class="box" x="284" y="57.0" width="23" height="7" rx="1"/><rect class="box" x="284" y="67.6" width="20" height="7" rx="1"/><rect class="box" x="284" y="78.2" width="17" height="7" rx="1"/><rect class="box" x="284" y="88.8" width="14" height="7" rx="1"/><rect class="box" x="284" y="99.4" width="23" height="7" rx="1"/><text x="311" y="133" class="m c d">10 classes</text></g><text x="24" y="412" class="m d">Python, PyTorch</text><text x="24" y="438" class="m a" style="font-size:14px">View code →</text>
+</svg>

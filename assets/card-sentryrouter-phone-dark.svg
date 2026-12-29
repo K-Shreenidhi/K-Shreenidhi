@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" width="400" height="456" role="img" aria-label="SentryRouter: LLM inference gateway with rate limits, failover and request deduplication. 10/50 concurrent requests get through a bucket holding 10 tokens. Stack: Python, FastAPI, Redis, Docker.">
+<title>SentryRouter: LLM inference gateway with rate limits, failover and request deduplication. 10/50 concurrent requests get through a bucket holding 10 tokens. Stack: Python, FastAPI, Redis, Docker.</title>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#EEF3F1}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#EEF3F1;font-size:13px}
+.d{fill:#A3AFAC}
+.a{fill:#3DF5B0}
+.on{fill:#07130E}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+.b{font-weight:700}
+.box{fill:#161B1E;stroke:#5C6A68;stroke-width:1.25}
+.w{fill:none;stroke:#5C6A68;stroke-width:1.25}
+.aw{fill:none;stroke:#3DF5B0;stroke-width:2}
+.r{stroke:#2C3438;stroke-width:1}
+.g{fill:none;stroke:#1A2023;stroke-width:1}
+.tip{fill:#5C6A68}
+.flow{stroke-dasharray:6 58;stroke-width:5;stroke-linecap:round;animation:f 2.4s linear infinite}@keyframes f{from{stroke-dashoffset:64}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<rect x=".5" y=".5" width="399" height="455" rx="6" fill="#101416" stroke="#2C3438"/>
+
+<text x="24" y="52" class="s b" style="font-size:30px">SentryRouter</text><text x="24" y="84" class="s" style="font-size:17px">LLM inference gateway with rate</text><text x="24" y="108" class="s" style="font-size:17px">limits, failover and request</text><text x="24" y="132" class="s" style="font-size:17px">deduplication.</text><text x="23" y="182" class="m b a" style="font-size:30px">10/50</text><text x="146" y="169" class="s d" style="font-size:15px">concurrent requests get through</text><text x="146" y="188" class="s d" style="font-size:15px">a bucket holding 10 tokens</text>
+<path class="r" d="M0 208.5H400M0 384.5H400"/>
+<g transform="translate(24 228)"><path class="w" d="M0 46H20"/><path class="w" d="M0 54H20"/><path class="w" d="M0 62H20"/><path class="w" d="M0 70H20"/><path class="w" d="M0 78H20"/><rect class="box" x="20" y="40" width="56" height="44" rx="4"/><text x="48.0" y="66.5" class="m c">limit</text><path class="w" d="M76 62L99 62"/><path class="tip" d="M99 62l-7 -4v8z"/><rect class="box" x="100" y="40" width="64" height="44" rx="4"/><text x="132.0" y="66.5" class="m c">dedupe</text><path class="w" d="M164 62L187 62"/><path class="tip" d="M187 62l-7 -4v8z"/><rect class="box" x="188" y="40" width="64" height="44" rx="4"/><text x="220.0" y="66.5" class="m c">router</text><path class="w" d="M252 54H270V48M270 34V26H288"/><path class="w" d="M265 36l10 10M275 36l-10 10"/><path class="aw" d="M252 70H270V98H288"/><path class="aw flow" d="M252 70H270V98H288"/><rect class="w" x="288" y="6" width="64" height="40" rx="4" stroke-dasharray="4 4"/><text x="320" y="30.5" class="m c d">mock A</text><rect class="box" x="288" y="78" width="64" height="40" rx="4"/><text x="320.0" y="102.5" class="m c">mock B</text><path class="w" d="M48 84L48 111"/><path class="tip" d="M48 111l-4 -7h8z"/><text x="48" y="128" class="m c d">429</text><text x="220" y="104" class="m c d">breaker</text></g><text x="24" y="412" class="m d">Python, FastAPI, Redis, Docker</text><text x="24" y="438" class="m a" style="font-size:14px">View code →</text>
+</svg>
